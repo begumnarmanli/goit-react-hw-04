@@ -1,0 +1,17 @@
+.imageCard {
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.imageCard img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+}
+
+.imageCard:hover {
+  transform: scale(1.05);
+}

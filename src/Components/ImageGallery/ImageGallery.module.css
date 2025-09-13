@@ -1,0 +1,11 @@
+.imageGallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  list-style: none;
+  padding: 0;
+  margin: 16px;
+}
+.imageGallery li {
+  list-style: none;
+}
